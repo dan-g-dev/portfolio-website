@@ -69,11 +69,11 @@ export const JOURNEY: readonly JourneyEntry[] = [
   {
     id: "evangadi",
     organisation: "Evangadi Tech",
-    title: "Full-Stack Web Application Development",
+    title: "Full-Stack Web Application Development Bootcamp",
     when: "November 2024 – April 2025",
-    kind: "Training programme",
+    kind: "Bootcamp",
     summary:
-      "Learned web development through hands-on projects, working with both frontend and backend technologies.",
+      "A bootcamp where I learned web development through hands-on projects, working with both frontend and backend technologies.",
     listLabel: "Projects built",
     list: [
       "E-commerce application",

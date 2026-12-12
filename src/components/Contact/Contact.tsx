@@ -17,8 +17,8 @@ export function Contact() {
             Have a project or <em>opportunity</em> in mind?
           </h2>
           <p className="contact__text">
-            I&apos;m open to software development internship opportunities, meaningful projects,
-            and collaborations where I can contribute, learn, and grow.
+            I&apos;m open to new opportunities, meaningful projects, and collaborations where I can
+            contribute to a development team, learn, and grow.
           </p>
 
           <div className="contact__actions">
