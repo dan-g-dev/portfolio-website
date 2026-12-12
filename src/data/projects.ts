@@ -56,7 +56,7 @@ export const PROJECTS: readonly Project[] = [
       { label: "Auth and security", items: ["JWT", "bcrypt", "Role-based authorization"] },
     ],
     features: [
-      "Home page with a featured hero and rows such as Popular in Ethiopia, Ethiopian Movies, and Ethiopian Series.",
+      "Home page with an auto-playing featured hero carousel and rows such as Popular in Ethiopia, Ethiopian Movies, and Ethiopian Series.",
       "Search, plus filtering by type, language, and genre.",
       "Title detail pages with poster, synopsis, genres, and rating.",
       "Registration and login with JWT authentication.",
@@ -68,6 +68,7 @@ export const PROJECTS: readonly Project[] = [
       "A React single-page app talks to an Express REST API, which reads and writes a MySQL database of six related tables, including a many-to-many link between titles and genres.",
       "Passwords are hashed with bcrypt and the server signs a JWT on login. An Axios interceptor attaches the token to every request.",
       "Roles are enforced on the server: protected routes require authentication and admin routes require the admin role, while the frontend redirects signed-out visitors to the login page.",
+      "The interface is built from reusable components such as movie cards and title rows.",
     ],
     notes: [
       "There is no video player yet. Play records a title in the watch history rather than streaming a video.",
@@ -151,6 +152,7 @@ export const PROJECTS: readonly Project[] = [
       "Payments go through a provider abstraction on the backend. Cash on Delivery is the working payment method, and the order stays pending until delivery.",
       "TeleBirr is wired in but not configured: the backend returns a clear error instead of faking a successful payment. CBE Birr and card payments are shown as unavailable.",
       "Separate seller and admin dashboards sit on top of role-aware API routes for listings, orders, offers, and categories.",
+      "The interface is built from 17 reusable React components, including the cart and checkout flows. A fetch-based API layer attaches the user's token to requests, and adapters map API responses to typed models.",
     ],
     notes: [
       "No real online payment provider is connected. Cash on Delivery is the only completed payment flow.",
@@ -192,10 +194,10 @@ export const PROJECTS: readonly Project[] = [
     implementation: [
       "Three roles (Admin, Manager, Developer) are enforced by server-side middleware, so permissions do not depend on the interface hiding buttons.",
       "Data is scoped by organization, so one organization's projects and tasks are not returned to another.",
-      "Dropping a card on another column sends a status update to the API, and an activity log records changes.",
+      "Dropping a card on another column updates the board instantly (an optimistic update) and then sends the status change to the API, while an activity log records changes.",
     ],
     notes: [
-      "No automated test suite yet.",
+      "API checks run through a shell-script smoke test (backend/test_suite.sh); there are no unit or frontend tests yet.",
       "Uploaded files are stored on the server's local disk, which suits a demo more than a multi-server deployment.",
       "No email verification or password reset yet.",
     ],

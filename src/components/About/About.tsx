@@ -55,9 +55,9 @@ export function About() {
               </a>
             </div>
             <p className="about__text" data-reveal style={{ "--d": "0.1s" } as React.CSSProperties}>
-              My experience is practical rather than formal. It comes from building projects by hand,
-              running into what breaks, and working out why. That is where most of what I know has
-              come from, and it is how I plan to keep learning.
+              My experience is practical. It comes from two internships and from building projects by
+              hand, running into what breaks, and working out why. That is where most of what I know
+              has come from, and it is how I plan to keep learning.
             </p>
           </div>
 

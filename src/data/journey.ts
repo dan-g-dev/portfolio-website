@@ -1,7 +1,7 @@
 /**
- * Education & learning journey. Only facts supplied by Daniel are included:
- * no certificates are claimed for Evangadi Tech or Geez Sec, and no dates are
- * given where none were provided (Evangadi Tech has no period listed).
+ * Experience, education and learning journey, matching Daniel's CV.
+ * Only facts supplied by Daniel are included: no certificates are claimed for
+ * Evangadi Tech or Geez Sec, and the internships have durations but no dates.
  */
 export interface Education {
   institution: string;
@@ -17,7 +17,9 @@ export interface JourneyEntry {
   /** Short label for the left meta column, e.g. a period. */
   when: string;
   kind: string;
-  summary: string;
+  summary?: string;
+  /** Short bullet points (used for internships). */
+  points?: readonly string[];
   listLabel?: string;
   list?: readonly string[];
 }
@@ -29,13 +31,47 @@ export const EDUCATION: Education = {
   status: "Undergraduate student",
 };
 
+export const EXPERIENCE: readonly JourneyEntry[] = [
+  {
+    id: "ehud",
+    organisation: "Ehud AI Studio",
+    title: "Frontend Engineering Intern",
+    when: "3 months",
+    kind: "Internship",
+    points: [
+      "Developing UIs for creative tools and dashboards with React, Next.js, TypeScript, and Tailwind CSS.",
+      "Using Git and taking part in code reviews, with mentorship from a senior engineer and the CTO.",
+    ],
+  },
+  {
+    id: "rnd",
+    organisation: "R & D Group",
+    title: "Software Development Intern",
+    when: "2 months",
+    kind: "Internship",
+    points: [
+      "Supported a team-led rebuild of a PHP learning management system in React, Node.js, Express.js, and MySQL, contributing frontend UI work, components, database tasks, and manual testing.",
+      "Completed an individual assignment: HireHub, a full-stack job and internship platform with applications, employer and admin dashboards, and AI-assisted CV-to-job matching.",
+    ],
+  },
+];
+
+/** Training and credentials, newest first. */
 export const JOURNEY: readonly JourneyEntry[] = [
+  {
+    id: "datascience",
+    organisation: "Udacity",
+    title: "Data Science Fundamentals Nanodegree",
+    when: "Completed October 23, 2026",
+    kind: "Completed credential",
+    summary: "Completed the Data Science Fundamentals Nanodegree on Udacity in October 2026.",
+  },
   {
     id: "evangadi",
     organisation: "Evangadi Tech",
-    title: "Full-Stack Development Training",
-    when: "Training programme",
-    kind: "Hands-on learning",
+    title: "Full-Stack Web Application Development",
+    when: "November 2024 – April 2025",
+    kind: "Training programme",
     summary:
       "Learned web development through hands-on projects, working with both frontend and backend technologies.",
     listLabel: "Projects built",
@@ -49,7 +85,7 @@ export const JOURNEY: readonly JourneyEntry[] = [
     id: "udacity",
     organisation: "Udacity",
     title: "Accenture Programming Fundamentals Nanodegree",
-    when: "Completed November 2024",
+    when: "Completed November 8, 2024",
     kind: "Completed credential",
     summary:
       "Completed this Nanodegree in November 2024, adding structured programming fundamentals alongside my hands-on projects.",
@@ -57,7 +93,7 @@ export const JOURNEY: readonly JourneyEntry[] = [
   {
     id: "geezsec",
     organisation: "Geez Sec",
-    title: "Cybersecurity Training",
+    title: "Cybersecurity and Ethical Hacking Training",
     when: "January – February 2024",
     kind: "Short training",
     summary:
