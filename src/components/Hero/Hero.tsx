@@ -26,9 +26,9 @@ export function Hero({ available }: { available: ReadonlySet<string> }) {
             </div>
 
             <p className="hero__aside">
-              I&apos;m an Information Systems student at Addis Ababa University, building web
-              applications and strengthening my full-stack development skills through hands-on
-              projects.
+              Information Systems undergraduate at Addis Ababa University and early-career
+              Full-Stack Developer building responsive web applications with React, Next.js,
+              TypeScript, Node.js, Express.js, and MySQL.
             </p>
 
             <div className="hero__ctas">

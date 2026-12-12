@@ -28,7 +28,7 @@ export const EDUCATION: Education = {
   institution: "Addis Ababa University",
   program: "Information Systems",
   started: "2023",
-  status: "Undergraduate student",
+  status: "Undergraduate",
 };
 
 export const EXPERIENCE: readonly JourneyEntry[] = [

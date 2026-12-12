@@ -4,7 +4,7 @@ export const CONTACT = {
   role: "Junior Full-Stack Developer",
   email: "danielgrima66@gmail.com",
   github: "https://github.com/dan-g-dev",
-  linkedin: "https://www.linkedin.com/in/daniel-girma-1888b9403",
+  linkedin: "https://www.linkedin.com/in/danielgirma",
   telegramHandle: "@coderboyzzz",
   telegram: "https://t.me/coderboyzzz",
 } as const;

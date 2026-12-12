@@ -25,7 +25,7 @@ export function About() {
           <p className="about__label">About</p>
           <p className="about__who">
             <strong>Daniel Girma</strong>
-            Information Systems student
+            Information Systems undergraduate
             <br />
             Addis Ababa University
           </p>
@@ -40,9 +40,9 @@ export function About() {
           <div className="about__cols">
             <div className="about__intro">
               <p className="about__lead" data-reveal>
-                I&apos;m Daniel Girma, an Information Systems student at Addis Ababa University working
-                toward becoming a stronger full-stack developer. I&apos;m drawn to software that solves
-                a real problem for the person using it.
+                I&apos;m Daniel Girma, an Information Systems undergraduate at Addis Ababa University
+                and an early-career full-stack developer. I&apos;m drawn to software that solves a real
+                problem for the person using it.
               </p>
               <a
                 className="about__cv"
