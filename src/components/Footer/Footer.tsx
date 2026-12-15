@@ -24,7 +24,7 @@ export function Footer() {
       <div className="footer__inner">
         <div className="footer__id">
           <p className="footer__name">{CONTACT.name}</p>
-          <p className="footer__role">Junior Full-Stack Developer.</p>
+          <p className="footer__role">Full-Stack Developer.</p>
         </div>
         <ul className="footer__links" aria-label="Social links">
           {SOCIALS.map(({ name, href, path }) => (

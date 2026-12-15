@@ -238,3 +238,11 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Phones: give the inline email link a comfortable tap area. */
+@media (max-width: 900px) {
+  .contact__direct a {
+    display: inline-block;
+    padding: 0.7rem 0;
+  }
+}

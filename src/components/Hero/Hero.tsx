@@ -18,7 +18,7 @@ export function Hero({ available }: { available: ReadonlySet<string> }) {
             <div className="hero__lead">
               <p className="hero__eyebrow">Hi, I&apos;m Daniel Girma</p>
               <h1 className="hero__title">
-                <span>Junior</span> <span>Full-Stack</span>{" "}
+                <span>Full-Stack</span>{" "}
                 <span>
                   Developer<i>.</i>
                 </span>

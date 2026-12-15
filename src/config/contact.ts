@@ -1,7 +1,7 @@
 /** Contact details exactly as supplied by Daniel. */
 export const CONTACT = {
   name: "Daniel Girma",
-  role: "Junior Full-Stack Developer",
+  role: "Full-Stack Developer",
   email: "danielgrima66@gmail.com",
   github: "https://github.com/dan-g-dev",
   linkedin: "https://www.linkedin.com/in/danielgirma",
