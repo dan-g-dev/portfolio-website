@@ -9,6 +9,7 @@
   --crimson: #e5173f;
   --magenta: #d4147a;
   --p: 0;
+  --title-size: clamp(2.75rem, min(7.4vw, 14svh), 9rem);
   position: relative;
   flex: 1;
   display: flex;
@@ -41,7 +42,8 @@
     "lead aside"
     "ctas aside";
   column-gap: clamp(1.5rem, 5vw, 5rem);
-  padding-bottom: clamp(1.25rem, 4svh, 3rem);
+  /* Lifts the title and buttons by about one title line, so the block sits higher with room above the specialty strip. */
+  padding-bottom: calc(clamp(1.25rem, 4svh, 3rem) + var(--title-size) * 0.9);
 }
 
 .hero__lead {
@@ -69,7 +71,7 @@
 
 .hero__title {
   margin: 0;
-  font-size: clamp(2.75rem, min(7.4vw, 14svh), 9rem);
+  font-size: var(--title-size);
   font-weight: 700;
   line-height: 0.94;
   letter-spacing: -0.045em;
